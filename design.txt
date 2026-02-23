@@ -1,0 +1,58 @@
+Design Document: Web-Game Interface Principles
+1. Visual Hierarchy & Information Density
+The interface prioritizes a high-information density without sacrificing clarity. This is achieved through a structured grid system that separates functional areas (navigation, gaming arena, social engagement) into distinct zones.
+
+Active Zones: The center of the screen is reserved for high-interaction elements (the betting wheel/grid), using larger scale and brighter luminosity.
+
+Passive Zones: Ancillary data like user lists, chat, and secondary navigation are placed on the periphery with smaller font sizes and muted backgrounds.
+
+Proximity: Related elements (e.g., a player's avatar, username, and their specific bet) are tightly grouped to ensure rapid data processing for the user.
+
+2. Atmospheric Dark Mode & Depth
+The design utilizes a sophisticated dark theme to reduce eye strain during long sessions and to make interactive elements "pop."
+
+Layering: Depth is created through subtle drop shadows and inner glows on cards, making them appear elevated above the background.
+
+Color as Status: A neutral, deep-blue background serves as the canvas, allowing color to be used strictly for functional status:
+
+Grey/Steel: Common/Neutral status.
+
+Green/Blue/Pink: Differential betting tiers or rarity levels.
+
+Vibrant Blue: Primary "Call to Action" (CTA) buttons.
+
+Materiality: Glassmorphism and frosted-glass effects are applied to overlays and sidebars to maintain a sense of space while separating UI layers.
+
+3. Typography & Numerical Legibility
+Because the platform relies heavily on live data and financial figures, typography is treated as a core utility.
+
+Sans-Serif Dominance: High-readability sans-serif fonts are used across all levels.
+
+Tabular Figures: Numbers (balances, chances, bets) use monospaced or proportional-width fonts to ensure columns of figures align vertically, allowing for quick comparison.
+
+Contrast Ratios: White and light-grey text on dark backgrounds ensures accessibility and high contrast for critical data points like "Chance %."
+
+4. Gamified Component Language
+The UI elements are designed to feel tactile and rewarding, mimicking physical gaming hardware or high-end arcade interfaces.
+
+Stateful Buttons: Buttons use gradients and glow effects to indicate they are "active" or "hovered," providing immediate haptic-style visual feedback.
+
+Iconography: Custom, high-fidelity icons (Mines, Roulette, Plinko) use consistent 3D styling or vibrant gradients to create a cohesive brand identity within the side navigation.
+
+Micro-interactions: The design implies smooth transitions, such as the glowing ring around the "active" betting card (the number 13 in the example), which guides the user's eye to the current game state.
+
+5. Community & Social Presence
+The interface treats social interaction not as a feature, but as a foundational design element.
+
+Integrated Social Feed: The "Chat" is a persistent vertical column, creating a sense of a "live" environment.
+
+User Identifiers: Avatars and handles are ubiquitous, appearing next to every bet and win to foster a competitive yet community-driven atmosphere.
+
+Live Updates: The layout is designed to accommodate constant motion, with scrolling leaderboards and live chat bubbles that keep the interface feeling "alive" and synchronized.
+
+6. Functional Minimalism in Navigation
+Despite the complexity of the data, the navigation is kept minimal to reduce cognitive load.
+
+Icon-Led Sidebars: Frequent actions (Home, FAQ, Blog) are relegated to the top, while game types are categorized on the left with recognizable icons, allowing the user to switch contexts without reading extensive text.
+
+Condensed Controls: Input fields for "Enter amount" and quick-bet buttons (+15, +25, etc.) are grouped together in a single horizontal bar to minimize mouse travel during high-speed gameplay.
